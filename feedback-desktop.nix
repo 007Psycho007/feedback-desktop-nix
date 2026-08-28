@@ -23,11 +23,11 @@
 
 let
   pname = "feedback-desktop";
-  version = "0.3.0-alpha.1";
+  version = "0.3.0-nightly.20260722";
 
   src = fetchurl {
-    url = "https://github.com/got-feedback/feedBack-desktop/releases/download/v${version}/feedback-0.3.0-x86_64.AppImage";
-    hash = "sha256-vq8IqVE6uXr7SUMndAbxWEuGxq1PWnAsFkZxKmANX4M=";
+    url = "https://github.com/got-feedback/feedBack-desktop/releases/download/nightly/feedback-0.3.0-x86_64.AppImage";
+    hash = "sha256-5VvadJ26XQa+MjgFW8tnmA4Bzjc6ScMUpL8uEeGW7/Y=";
   };
 
   appimageContents = appimageTools.extract { inherit pname version src; };
