@@ -19,6 +19,10 @@ inputs.feedback-desktop.url = "git+ssh://git@github.com/007Psycho007/feedback-de
 then reference `feedback-desktop.packages.${system}.default` from an
 overlay or `environment.systemPackages`.
 
+If your flake already has its own `nixpkgs` input, add
+`inputs.feedback-desktop.inputs.nixpkgs.follows = "nixpkgs";` to avoid
+evaluating a second copy of nixpkgs.
+
 Two channels are provided:
 
 - `feedback-desktop` (default) — tracks upstream's versioned `alpha`
